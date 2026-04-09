@@ -41,7 +41,7 @@ VeriLens AI/
 │   └── fake/
 │
 ├── src/
-│   ├── data_loader.py
+│   ├── gradcam.py
 │   ├── preprocess.py
 │   ├── model.py
 │   ├── train.py
@@ -51,7 +51,7 @@ VeriLens AI/
 │   └── app.py
 │
 ├── models/
-│   └── model.h5
+│   └── model.keras
 │
 ├── requirements.txt
 └── README.md
@@ -64,7 +64,7 @@ VeriLens AI/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/harshvardhan7851/verilens-ai.git
+git clone https://github.com/harshvardhan7851/verilens.git
 cd verilens-ai
 ```
 
