@@ -34,17 +34,25 @@ With the rise of deepfakes and digital manipulation, verifying image authenticit
 ## 🏗️ Project Structure
 
 ```
-verilens-ai/
+VeriLens AI/
+│
+├── data/
+│   ├── real/
+│   └── fake/
 │
 ├── src/
+│   ├── data_loader.py
+│   ├── preprocess.py
 │   ├── model.py
-│   ├── gradcam.py
+│   ├── train.py
+│   └── predict.py
 │
 ├── app/
 │   └── app.py
 │
 ├── models/
-├── data/
+│   └── model.h5
+│
 ├── requirements.txt
 └── README.md
 ```
@@ -56,7 +64,7 @@ verilens-ai/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/verilens-ai.git
+git clone https://github.com/harshvardhan7851/verilens-ai.git
 cd verilens-ai
 ```
 
